@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Calculator</h1>
+      <button id="themeToggle" aria-label="Toggle dark mode">🌓</button>
+    </header>
+
+    <section class="calc">
+      <input id="display" class="display" type="text" inputmode="numeric" autocomplete="off" aria-label="Calculator display" readonly />
+      <div class="grid">
+        <button class="btn action" data-key="Clear" aria-label="Clear" title="Clear (Esc)">AC</button>
+        <button class="btn action" data-key="Backspace" aria-label="Delete" title="Delete (Backspace)">DEL</button>
+        <button class="btn action" data-op="%" aria-label="Percent">%</button>
+        <button class="btn op" data-op="/" aria-label="Divide">÷</button>
+
+        <button class="btn" data-num="7">7</button>
+        <button class="btn" data-num="8">8</button>
+        <button class="btn" data-num="9">9</button>
+        <button class="btn op" data-op="*" aria-label="Multiply">×</button>
+
+        <button class="btn" data-num="4">4</button>
+        <button class="btn" data-num="5">5</button>
+        <button class="btn" data-num="6">6</button>
+        <button class="btn op" data-op="-" aria-label="Minus">−</button>
+
+        <button class="btn" data-num="1">1</button>
+        <button class="btn" data-num="2">2</button>
+        <button class="btn" data-num="3">3</button>
+        <button class="btn op" data-op="+" aria-label="Plus">+</button>
+
+        <button class="btn" data-num="0" style="grid-column: span 2;">0</button>
+        <button class="btn" data-num=".">.</button>
+        <button class="btn equals" data-key="Enter" aria-label="Equals">=</button>
+      </div>
+      <p class="hint">Tip: Use your keyboard (0–9, + − × ÷, Enter, Backspace, Esc)</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
